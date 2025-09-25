@@ -1,0 +1,16 @@
+{
+  "templateName": "birthdayCard",
+  "textBoxes": [
+    {
+      "id": 1,
+      "value": "Happy Birthday!"
+    },
+    {
+      "id": 2,
+      "value": "Name"
+    }
+  ],
+  "images": [
+    "uploads\\1758789149075-Gemini_Generated_Image_3znk073znk073znk.png"
+  ]
+}
